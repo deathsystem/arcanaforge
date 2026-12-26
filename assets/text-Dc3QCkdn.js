@@ -1,0 +1,1 @@
+function e(e,t){if(e.length<=t)return e;let n=``;for(let r of e){if(n.length+r.length>t)break;n+=r}return n}function t(e){let t=Array.from(e);return t.pop(),t.join(``)}export{t as n,e as t};
